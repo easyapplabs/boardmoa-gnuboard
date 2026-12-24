@@ -3,12 +3,10 @@
 스마트폰 게시판 앱 **게시판모아**가 그누보드5 사이트의 게시판을 읽고 쓸 수 있게 하는 플러그인입니다.
 
 - 앱 받기: [iPhone·iPad (App Store)](https://apps.apple.com/kr/app/id6826114071) · [Android (Google Play)](https://play.google.com/store/apps/details?id=com.easyapplabs.boardmoa)
-- 최신 버전: **1.2.0 (시험판)** · 내려받기: [releases/appapi-gnu-1.2.0.zip](releases/appapi-gnu-1.2.0.zip) · [latest.json](latest.json)
+- 최신 버전: **1.2.0** · 내려받기: [releases/appapi-gnu-1.2.0.zip](releases/appapi-gnu-1.2.0.zip) · [latest.json](latest.json)
 - 설치한 뒤에는 관리 화면(관리자 → 환경설정 → 게시판모아 앱)의 [업데이트 확인]으로 새 버전을 받습니다.
 - XE 1.11·Rhymix 사이트용 모듈은 [boardmoa-appapi](https://github.com/easyapplabs/boardmoa-appapi), XE3 는 [boardmoa-appapi-xe3](https://github.com/easyapplabs/boardmoa-appapi-xe3), WordPress 는 [boardmoa-wordpress](https://github.com/easyapplabs/boardmoa-wordpress) 에 있습니다.
 
-
-> **시험판입니다.** 그누보드 연동은 아직 시험 중입니다.
 
 그누보드5 사이트의 게시판을 스마트폰 앱 '게시판모아'에서 보고 쓸 수 있게 하는 플러그인입니다.
 누가 무엇을 볼 수 있는지는 그누보드의 게시판 권한(목록·읽기·쓰기·댓글 레벨, 그룹 접근, 비밀글, 본인확인, 포인트)과 같습니다.
